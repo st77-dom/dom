@@ -29,6 +29,7 @@
   <meta name="twitter:image" content="https://placehold.co/1200x630/1F2933/22C55E?text=Site+%2B+Automation">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://placehold.co" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script>
@@ -49,6 +50,7 @@
 <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
   <symbol id="i-code" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></symbol>
   <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
   <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
   <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
@@ -86,6 +88,7 @@
     <nav class="nav" id="nav" aria-label="Основная навигация">
       <a href="#services">Услуги</a>
       <a href="#automation">Автоматизация</a>
+      <a href="#portfolio">Работы</a>
       <a href="#process">Процесс</a>
       <a href="#pricing">Стоимость</a>
       <a href="#faq">FAQ</a>
@@ -133,8 +136,8 @@
             <svg class="icon icon--fill" aria-hidden="true"><use href="#i-telegram"/></svg>
             Обсудить проект
           </a>
-          <a class="btn btn-outline" href="#services">
-            Что я делаю
+          <a class="btn btn-outline" href="#portfolio">
+            Смотреть работы
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
           </a>
         </div>
@@ -303,6 +306,152 @@
           Проверить мою форму
           <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ПОРТФОЛИО
+       ============================================================ -->
+  <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">Портфолио</p>
+          <h2 id="portfolio-title" class="reveal">Проекты, где сайт работает на бизнес</h2>
+        </div>
+        <p class="section-lead reveal">
+          Шесть примеров: лендинги, каталоги и сайты услуг. В двух проектах — полная
+          связка «сайт + автоматизация заявок».
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/22C55E?text=COFFEE+%2F+PAR" alt="Скриншот сайта кофейни «Пар» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge project-badge--accent">Сайт + автоматизация</span>
+          </div>
+          <div class="project-body">
+            <h3>Кофейня «Пар»</h3>
+            <p class="project-task">Лендинг с меню и заявками на корпоративы. Нужно было разгрузить администратора и не терять брони.</p>
+            <p class="project-result"><span>Результат:</span> заявки приходят в Telegram и Google Таблицу, администратор отвечает в течение 10 минут.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">HTML/CSS/JS</li>
+              <li class="stack-tag">Telegram Bot</li>
+              <li class="stack-tag">Google Sheets</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Кофейня «Пар»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--reveal-delay:60ms">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/4ADE80?text=BEAUTY+%2F+VETKA" alt="Скриншот сайта салона красоты «Ветка» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge">Сайт</span>
+          </div>
+          <div class="project-body">
+            <h3>Салон «Ветка»</h3>
+            <p class="project-task">Страница услуг и онлайн-запись. Важно было показать цены без «уточняйте по телефону».</p>
+            <p class="project-result"><span>Результат:</span> клиент выбирает услугу и время за минуту, администратор видит запись в календаре.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">Tilda</li>
+              <li class="stack-tag">Google Calendar</li>
+              <li class="stack-tag">Telegram</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Салон «Ветка»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--reveal-delay:120ms">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/22C55E?text=WOOD+%2F+UGOL" alt="Скриншот сайта мастерской мебели «Угол» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge">Сайт</span>
+          </div>
+          <div class="project-body">
+            <h3>Мастерская «Угол»</h3>
+            <p class="project-task">Каталог мебели с расчётом стоимости и формой замеров. Заявок было много, а данных для расчёта — мало.</p>
+            <p class="project-result"><span>Результат:</span> менеджер получает заявку с параметрами и бюджетом — без переписки на 20 сообщений.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">HTML/CSS/JS</li>
+              <li class="stack-tag">Notion</li>
+              <li class="stack-tag">Telegram</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Мастерская «Угол»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/4ADE80?text=DENTAL+%2F+WHITE+NOISE" alt="Скриншот сайта стоматологии «Белый шум» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge project-badge--accent">Сайт + автоматизация</span>
+          </div>
+          <div class="project-body">
+            <h3>Стоматология «Белый шум»</h3>
+            <p class="project-task">Лендинг услуг с записью и ответами на частые вопросы. Пациенты боялись звонить и откладывали визит.</p>
+            <p class="project-result"><span>Результат:</span> заявки на консультацию идут в amoCRM, пациент сразу получает подтверждение и памятку.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">Tilda</li>
+              <li class="stack-tag">amoCRM</li>
+              <li class="stack-tag">Telegram</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Стоматология «Белый шум»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--reveal-delay:60ms">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/22C55E?text=BREAD+%2F+WARM" alt="Скриншот сайта доставки «Тёплый хлеб» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge">Сайт</span>
+          </div>
+          <div class="project-body">
+            <h3>Доставка «Тёплый хлеб»</h3>
+            <p class="project-task">Одностраничник с меню, зонами доставки и формой заказа. Заказы терялись в директе и личных сообщениях.</p>
+            <p class="project-result"><span>Результат:</span> заказ приходит в Telegram с адресом и составом, собирается в таблицу для курьера.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">HTML/CSS/JS</li>
+              <li class="stack-tag">Telegram Bot</li>
+              <li class="stack-tag">Google Sheets</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Доставка «Тёплый хлеб»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--reveal-delay:120ms">
+          <div class="project-media">
+            <img src="https://placehold.co/800x600/1F2933/4ADE80?text=STUDIO+%2F+SHAG" alt="Скриншот сайта студии «Шаг» — плейсхолдер" width="800" height="600" loading="lazy" decoding="async">
+            <span class="project-badge">Сайт</span>
+          </div>
+          <div class="project-body">
+            <h3>Студия «Шаг»</h3>
+            <p class="project-task">Лендинг пробных занятий с расписанием и записью. Нужно было показать атмосферу, а не просто список тренировок.</p>
+            <p class="project-result"><span>Результат:</span> форма ведёт в Telegram, тренер получает уведомление, клиент — подтверждение и адрес студии.</p>
+            <ul class="project-stack" aria-label="Стек проекта">
+              <li class="stack-tag">Tilda</li>
+              <li class="stack-tag">Telegram</li>
+              <li class="stack-tag">Airtable</li>
+            </ul>
+            <a class="project-link" href="https://t.me/chiROGG15PST" data-link="telegram" data-message-text="Здравствуйте! Хочу посмотреть кейс: Студия «Шаг»">
+              Запросить кейс
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -670,6 +819,7 @@
       <ul class="footer-links">
         <li><a href="#services">Что я делаю</a></li>
         <li><a href="#automation">Автоматизация заявок</a></li>
+        <li><a href="#portfolio">Портфолио</a></li>
         <li><a href="#process">Процесс работы</a></li>
         <li><a href="#pricing">Стоимость</a></li>
         <li><a href="#faq">Частые вопросы</a></li>
